@@ -1,0 +1,52 @@
+{
+  "predictions_file": "outputs/b0_small/predictions.jsonl",
+  "evaluation_csv": "data/b0_available_test.csv",
+  "scores_file": "outputs/b0_small/bem/scores.jsonl",
+  "number_of_examples": 3184,
+  "overall": {
+    "correct": 644,
+    "total": 3184,
+    "accuracy": 0.2022613065326633,
+    "accuracy_percent": 20.22613065326633
+  },
+  "by_dataset": {
+    "inaturalist": {
+      "correct": 614,
+      "total": 3000,
+      "accuracy": 0.20466666666666666,
+      "accuracy_percent": 20.466666666666665
+    },
+    "landmarks": {
+      "correct": 30,
+      "total": 184,
+      "accuracy": 0.16304347826086957,
+      "accuracy_percent": 16.304347826086957
+    }
+  },
+  "by_question_type": {
+    "2_hop": {
+      "correct": 105,
+      "total": 524,
+      "accuracy": 0.20038167938931298,
+      "accuracy_percent": 20.0381679389313
+    },
+    "automatic": {
+      "correct": 448,
+      "total": 1567,
+      "accuracy": 0.2858966177409062,
+      "accuracy_percent": 28.58966177409062
+    },
+    "multi_answer": {
+      "correct": 33,
+      "total": 540,
+      "accuracy": 0.06111111111111111,
+      "accuracy_percent": 6.111111111111111
+    },
+    "templated": {
+      "correct": 58,
+      "total": 553,
+      "accuracy": 0.10488245931283906,
+      "accuracy_percent": 10.488245931283906
+    }
+  }
+}

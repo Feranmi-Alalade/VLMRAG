@@ -1,0 +1,116 @@
+
+# ==========================================
+# VLMRAG - Git Ignore
+# ==========================================
+
+# 1. Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# 2. Python cache and build files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# 3. Secrets and credentials
+.env
+.env.*
+!.env.example
+.kaggle/
+.huggingface/
+kaggle.json
+credentials.json
+secrets.json
+token.json
+*.pem
+*.key
+
+# 4. Datasets
+data/
+
+# 5. Downloaded models and checkpoints
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+
+# 6. Experiment outputs
+# Keep evaluation results for reproducibility:
+# - summary.json
+# - results.csv
+# - scores.jsonl
+# - predictions.jsonl
+
+# Ignore temporary output files
+outputs/**/*.tmp
+outputs/**/*.temp
+outputs/**/*.log
+outputs/**/*.bak
+outputs/**/tmp/
+outputs/**/cache/
+
+# 7. Older results
+# Keep old experiment results for comparison,
+# unless they are too large.
+old_results/**/*.tmp
+old_results/**/*.log
+
+# 8. SLURM and execution logs
+logs/
+slurm-*.out
+slurm-*.err
+*.log
+
+# 9. Jupyter temporary files
+.ipynb_checkpoints/
+
+# 10. Editor and operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 11. Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+.cache/
+
+# 12. Local profiling and monitoring
+profiler/
+wandb/
+tensorboard/
+runs/
+
+# ==========================================
+# Files that remain trackable:
+# ==========================================
+# scripts/
+# *.py
+# *.sh
+# pyproject.toml
+# uv.lock
+# README.md
+# outputs/**/summary.json
+# outputs/**/results.csv
+# outputs/**/scores.jsonl
+# outputs/**/predictions.jsonl
+# old_results/ (except ignored files)
+# ==========================================
