@@ -51,7 +51,7 @@ echo "============================================================"
 
 python -u scripts/evaluate_b0_bem.py \
     --predictions outputs/b0_4b_bf16/predictions.jsonl \
-    --test-csv data/b0_available_test.csv \
+    --test-csv data/encyclopedic_vqa/b0_available_test.csv \
     --scores-output outputs/b0_4b_bf16/bem/scores.jsonl \
     --summary-output outputs/b0_4b_bf16/bem/summary.json \
     --csv-output outputs/b0_4b_bf16/bem/results.csv

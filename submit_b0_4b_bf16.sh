@@ -32,7 +32,7 @@ echo "/home/alalade/mensink_reproduction/models/qwen3-vl-4b"
 
 echo
 echo "Dataset:"
-echo "data/b0_available_test.csv"
+echo "data/encyclopedic_vqa/b0_available_test.csv"
 
 echo
 echo "Expected questions: 5750"
@@ -44,9 +44,9 @@ echo "============================================================"
 
 python -u scripts/run_b0.py \
     --model-path models/qwen3-vl-4b \
-    --test-csv data/b0_available_test.csv \
-    --inaturalist-dir data/images/inaturalist \
-    --landmarks-dir data/images/landmarks \
+    --test-csv data/encyclopedic_vqa/b0_available_test.csv \
+    --inaturalist-dir data/encyclopedic_vqa/images/inaturalist \
+    --landmarks-dir data/encyclopedic_vqa/images/landmarks \
     --output outputs/b0_4b_bf16/predictions.jsonl \
     --max-new-tokens 64
 

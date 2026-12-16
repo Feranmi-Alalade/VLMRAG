@@ -1,8 +1,8 @@
 import pandas as pd
 from pathlib import Path
 
-TEST_PATH = "data/test.csv"
-OUTPUT_DIR = Path("data/image_lists")
+TEST_PATH = "data/encyclopedic_vqa/test.csv"
+OUTPUT_DIR = Path("data/encyclopedic_vqa/image_lists")
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 

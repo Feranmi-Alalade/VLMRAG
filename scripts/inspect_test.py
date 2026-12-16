@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Load the test split
-test = pd.read_csv("data/test.csv")
+test = pd.read_csv("data/encyclopedic_vqa/test.csv")
 
 print("=" * 80)
 print("TEST DATASET OVERVIEW")

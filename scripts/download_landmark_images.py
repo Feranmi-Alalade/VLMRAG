@@ -5,11 +5,11 @@ import random
 from pathlib import Path
 from urllib.parse import urlparse
 
-IDS_PATH = Path("data/image_lists/landmark_image_ids.txt")
-METADATA_PATH = Path("data/metadata/gldv2_train.csv")
-OUTPUT_DIR = Path("data/images/landmarks")
-FAILED_PATH = Path("data/metadata/failed_landmark_downloads.txt")
-MISSING_PATH = Path("data/metadata/missing_landmark_ids.txt")
+IDS_PATH = Path("data/encyclopedic_vqa/image_lists/landmark_image_ids.txt")
+METADATA_PATH = Path("data/encyclopedic_vqa/metadata/gldv2_train.csv")
+OUTPUT_DIR = Path("data/encyclopedic_vqa/images/landmarks")
+FAILED_PATH = Path("data/encyclopedic_vqa/metadata/failed_landmark_downloads.txt")
+MISSING_PATH = Path("data/encyclopedic_vqa/metadata/missing_landmark_ids.txt")
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 FAILED_PATH.parent.mkdir(parents=True, exist_ok=True)

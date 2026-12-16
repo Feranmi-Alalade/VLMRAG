@@ -3,19 +3,19 @@ import pandas as pd
 from pathlib import Path
 
 IDS_PATH = Path(
-    "data/image_lists/inaturalist_image_ids.txt"
+    "data/encyclopedic_vqa/image_lists/inaturalist_image_ids.txt"
 )
 
 VAL_JSON_PATH = Path(
-    "data/metadata/inaturalist/val.json"
+    "data/encyclopedic_vqa/metadata/inaturalist/val.json"
 )
 
 OUTPUT_PATH = Path(
-    "data/metadata/inaturalist/inaturalist_val_matches.csv"
+    "data/encyclopedic_vqa/metadata/inaturalist/inaturalist_val_matches.csv"
 )
 
 MISSING_PATH = Path(
-    "data/metadata/inaturalist/inaturalist_missing_after_val.txt"
+    "data/encyclopedic_vqa/metadata/inaturalist/inaturalist_missing_after_val.txt"
 )
 
 required_ids = {

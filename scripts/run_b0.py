@@ -27,21 +27,21 @@
 #     parser.add_argument(
 #         "--test-csv",
 #         type=str,
-#         default="data/b0_available_test.csv",
+#         default="data/encyclopedic_vqa/b0_available_test.csv",
 #         help="CSV containing questions to evaluate.",
 #     )
 
 #     parser.add_argument(
 #         "--inaturalist-dir",
 #         type=str,
-#         default="data/images/inaturalist",
+#         default="data/encyclopedic_vqa/images/inaturalist",
 #         help="Directory containing iNaturalist images.",
 #     )
 
 #     parser.add_argument(
 #         "--landmarks-dir",
 #         type=str,
-#         default="data/images/landmarks",
+#         default="data/encyclopedic_vqa/images/landmarks",
 #         help="Directory containing landmark images.",
 #     )
 
@@ -617,21 +617,21 @@ def parse_args():
     parser.add_argument(
         "--test-csv",
         type=str,
-        default="data/b0_available_test.csv",
+        default="data/encyclopedic_vqa/b0_available_test.csv",
         help="CSV containing questions to evaluate.",
     )
 
     parser.add_argument(
         "--inaturalist-dir",
         type=str,
-        default="data/images/inaturalist",
+        default="data/encyclopedic_vqa/images/inaturalist",
         help="Directory containing iNaturalist images.",
     )
 
     parser.add_argument(
         "--landmarks-dir",
         type=str,
-        default="data/images/landmarks",
+        default="data/encyclopedic_vqa/images/landmarks",
         help="Directory containing landmark images.",
     )
 

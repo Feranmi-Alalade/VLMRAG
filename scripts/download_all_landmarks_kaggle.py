@@ -3,15 +3,15 @@
 # from pathlib import Path
 
 # IDS_PATH = Path(
-#     "data/image_lists/landmark_image_ids.txt"
+#     "data/encyclopedic_vqa/image_lists/landmark_image_ids.txt"
 # )
 
 # OUTPUT_DIR = Path(
-#     "data/images/landmarks"
+#     "data/encyclopedic_vqa/images/landmarks"
 # )
 
 # FAILED_PATH = Path(
-#     "data/metadata/failed_all_landmarks_kaggle.txt"
+#     "data/encyclopedic_vqa/metadata/failed_all_landmarks_kaggle.txt"
 # )
 
 # COMPETITION = "landmark-recognition-2021"
@@ -214,9 +214,9 @@ import subprocess
 import time
 from pathlib import Path
 
-IDS_PATH = Path("data/image_lists/landmark_image_ids.txt")
-OUTPUT_DIR = Path("data/images/landmarks")
-FAILED_PATH = Path("data/metadata/failed_all_landmarks_kaggle.txt")
+IDS_PATH = Path("data/encyclopedic_vqa/image_lists/landmark_image_ids.txt")
+OUTPUT_DIR = Path("data/encyclopedic_vqa/images/landmarks")
+FAILED_PATH = Path("data/encyclopedic_vqa/metadata/failed_all_landmarks_kaggle.txt")
 
 COMPETITION = "landmark-recognition-2021"
 

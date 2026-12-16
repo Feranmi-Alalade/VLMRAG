@@ -3,19 +3,19 @@ import tarfile
 from pathlib import Path
 
 MATCHES_PATH = Path(
-    "data/metadata/inaturalist/inaturalist_val_matches.csv"
+    "data/encyclopedic_vqa/metadata/inaturalist/inaturalist_val_matches.csv"
 )
 
 ARCHIVE_PATH = Path(
-    "data/metadata/inaturalist/val.tar.gz"
+    "data/encyclopedic_vqa/metadata/inaturalist/val.tar.gz"
 )
 
 OUTPUT_DIR = Path(
-    "data/images/inaturalist"
+    "data/encyclopedic_vqa/images/inaturalist"
 )
 
 FAILED_PATH = Path(
-    "data/metadata/inaturalist/"
+    "data/encyclopedic_vqa/metadata/inaturalist/"
     "missing_after_extraction.txt"
 )
 

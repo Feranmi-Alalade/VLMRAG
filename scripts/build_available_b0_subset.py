@@ -3,18 +3,18 @@ from pathlib import Path
 import pandas as pd
 
 
-TEST_CSV = Path("data/test.csv")
+TEST_CSV = Path("data/encyclopedic_vqa/test.csv")
 
 INAT_DIR = Path(
-    "data/images/inaturalist"
+    "data/encyclopedic_vqa/images/inaturalist"
 )
 
 LANDMARK_DIR = Path(
-    "data/images/landmarks"
+    "data/encyclopedic_vqa/images/landmarks"
 )
 
 OUTPUT_CSV = Path(
-    "data/b0_available_test.csv"
+    "data/encyclopedic_vqa/b0_available_test.csv"
 )
 
 
